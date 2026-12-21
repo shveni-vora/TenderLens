@@ -1,0 +1,213 @@
+[
+  {
+    "file": "tenderlens-ie-cochin.pdf",
+    "sha256": "87cc890fdaa94280f9a511d8d67ed2e780fda3c24476bf34962b9a60bc59a160",
+    "source_url": "https://cochinport.gov.in/uploads/tenders_attachments/tenders_attachment11776143093205627332.pdf",
+    "page": 8,
+    "labels": {
+      "estimated_tender_value": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "207843934.00"
+        }
+      },
+      "earnest_money_deposit": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "4905200.00"
+        }
+      },
+      "tender_document_fee": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "11800.00"
+        }
+      },
+      "minimum_turnover": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "62354000.00"
+        }
+      },
+      "contract_duration": {
+        "status": "found",
+        "value": {
+          "value": "12",
+          "unit": "month"
+        }
+      },
+      "pre_bid_meeting_date": {
+        "status": "found",
+        "value": {
+          "date": "2026-04-21",
+          "time": "11:00",
+          "precision": "minute"
+        }
+      },
+      "submission_deadline": {
+        "status": "found",
+        "value": {
+          "date": "2026-05-05",
+          "time": "15:00",
+          "precision": "minute"
+        }
+      },
+      "bid_opening_date": {
+        "status": "found",
+        "value": {
+          "date": "2026-05-05",
+          "time": "15:30",
+          "precision": "minute"
+        }
+      },
+      "publication_date": {
+        "status": "missing",
+        "value": null
+      },
+      "msme_exemptions": {
+        "status": "missing",
+        "value": null
+      },
+      "mandatory_certifications": {
+        "status": "missing",
+        "value": null
+      }
+    }
+  },
+  {
+    "file": "tenderlens-ie-jharkhand.pdf",
+    "sha256": "83aa98cf51c3b71e9b590f339a9d3d06065686153bed69fe5bfa606ef342a397",
+    "source_url": "https://forest.jharkhand.gov.in/admin/deptorders/departmental-orders_192.pdf",
+    "page": 1,
+    "labels": {
+      "earnest_money_deposit": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "80000.00"
+        }
+      },
+      "tender_document_fee": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "5000.00"
+        }
+      },
+      "minimum_turnover": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "2000000.00"
+        }
+      },
+      "contract_duration": {
+        "status": "found",
+        "value": {
+          "value": "6",
+          "unit": "month"
+        }
+      },
+      "pre_bid_meeting_date": {
+        "status": "found",
+        "value": {
+          "date": "2025-11-21",
+          "time": "11:30",
+          "precision": "minute"
+        }
+      },
+      "submission_deadline": {
+        "status": "found",
+        "value": {
+          "date": "2025-11-28",
+          "time": "13:00",
+          "precision": "minute"
+        }
+      },
+      "bid_opening_date": {
+        "status": "found",
+        "value": {
+          "date": "2025-12-01",
+          "time": "15:00",
+          "precision": "minute"
+        }
+      },
+      "publication_date": {
+        "status": "missing",
+        "value": null
+      },
+      "estimated_tender_value": {
+        "status": "missing",
+        "value": null
+      },
+      "performance_security": {
+        "status": "missing",
+        "value": null
+      },
+      "required_experience_years": {
+        "status": "missing",
+        "value": null
+      }
+    }
+  },
+  {
+    "file": "tenderlens-ie-tourism.pdf",
+    "sha256": "faf6bd8255a2cd1ac65c3784a0cbccb854b643718853c1838e740f65b0f0e4a0",
+    "source_url": "https://diprfile.rajasthan.gov.in/nitRelease/1397/2026/68-Urgent.pdf",
+    "page": 3,
+    "labels": {
+      "estimated_tender_value": {
+        "status": "found",
+        "value": {
+          "currency": "INR",
+          "amount": "980000.00"
+        }
+      },
+      "publication_date": {
+        "status": "found",
+        "value": {
+          "date": "2026-01-21",
+          "precision": "date"
+        }
+      },
+      "submission_deadline": {
+        "status": "found",
+        "value": {
+          "date": "2026-01-29",
+          "precision": "date"
+        }
+      },
+      "bid_opening_date": {
+        "status": "found",
+        "value": {
+          "date": "2026-01-29",
+          "precision": "date"
+        }
+      },
+      "earnest_money_deposit": {
+        "status": "missing",
+        "value": null
+      },
+      "tender_document_fee": {
+        "status": "missing",
+        "value": null
+      },
+      "pre_bid_meeting_date": {
+        "status": "missing",
+        "value": null
+      },
+      "contract_duration": {
+        "status": "missing",
+        "value": null
+      },
+      "geographical_restrictions": {
+        "status": "missing",
+        "value": null
+      }
+    }
+  }
+]

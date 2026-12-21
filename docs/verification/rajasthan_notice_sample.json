@@ -1,0 +1,33 @@
+{
+  "is_demo": false,
+  "records": [
+    {
+      "external_id": "WSC2526WSOB02733",
+      "reference_number": "27/2025-26",
+      "title": "Construction of CCT, Deep CCT, ECD, MPT, PRT ETC. WORK BLOCK SABLA MJSA 2.2",
+      "issuing_organization": "SE cum PM WCDC Dungarpur",
+      "government_department": "Watershed Development and Soil Conservation",
+      "publication_date": "04/02/2026",
+      "submission_deadline": "14/02/2026",
+      "opening_date": "16/02/2026",
+      "location": "Sabla",
+      "category": "Works",
+      "estimated_value": "8692818.00",
+      "source_url": "https://diprfile.rajasthan.gov.in/nitRelease/2753/2026/153-UT.pdf#page=3",
+      "document_urls": ["https://diprfile.rajasthan.gov.in/nitRelease/2753/2026/153-UT.pdf"]
+    },
+    {
+      "external_id": "TOU2526GSRC00100",
+      "reference_number": "280",
+      "title": "Inviting open competitive bidding for supply of computer items and toner refilling in tourism department",
+      "government_department": "Commissioner Tourism Department",
+      "publication_date": "21/01/2026",
+      "submission_deadline": "29/01/2026",
+      "opening_date": "29/01/2026",
+      "category": "Goods",
+      "estimated_value": "980000.00",
+      "source_url": "https://diprfile.rajasthan.gov.in/nitRelease/1397/2026/68-Urgent.pdf#page=3",
+      "document_urls": ["https://diprfile.rajasthan.gov.in/nitRelease/1397/2026/68-Urgent.pdf"]
+    }
+  ]
+}

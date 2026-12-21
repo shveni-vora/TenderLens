@@ -1,0 +1,139 @@
+{
+  "profiles": [
+    {
+      "id": "it-supplier",
+      "name": "Regional IT Supplier",
+      "industry": "Information Technology",
+      "products": [
+        "computer items",
+        "printer cartridges"
+      ],
+      "services": [
+        "toner refilling",
+        "hardware maintenance"
+      ],
+      "technical_capabilities": [
+        "printer service",
+        "asset configuration"
+      ],
+      "experience_years": 4,
+      "annual_turnover_inr": "2600000",
+      "preferred_locations": [
+        "Rajasthan"
+      ],
+      "preferred_tender_min_inr": "100000",
+      "preferred_tender_max_inr": "5000000",
+      "locations": [
+        "Rajasthan"
+      ],
+      "certifications": [
+        "ISO 9001:2015"
+      ],
+      "registration_status": "msme",
+      "expected_first": "TOU2526GSRC00100"
+    },
+    {
+      "id": "fire-contractor",
+      "name": "Fire Systems Contractor",
+      "industry": "Construction and Infrastructure",
+      "products": [
+        "fire pumps"
+      ],
+      "services": [
+        "fire fighting facility installation"
+      ],
+      "technical_capabilities": [
+        "pump commissioning",
+        "fire detection"
+      ],
+      "experience_years": 12,
+      "annual_turnover_inr": "70000000",
+      "preferred_locations": [
+        "NTB Jetty",
+        "Kerala"
+      ],
+      "preferred_tender_min_inr": "150000000",
+      "preferred_tender_max_inr": "250000000",
+      "locations": [
+        "Kerala"
+      ],
+      "certifications": [
+        "ISO 9001:2015"
+      ],
+      "registration_status": "other",
+      "other_registration": "GST",
+      "expected_first": "COPA/CME/2026-27/FFF/NTB"
+    },
+    {
+      "id": "environment-consultant",
+      "name": "Environmental Advisory Firm",
+      "industry": "Professional Services",
+      "products": [],
+      "services": [
+        "technical agency",
+        "carbon credit assessment",
+        "climate consulting"
+      ],
+      "technical_capabilities": [
+        "carbon accounting",
+        "applied research"
+      ],
+      "experience_years": 7,
+      "annual_turnover_inr": "3200000",
+      "preferred_locations": [
+        "Jharkhand",
+        "Odisha"
+      ],
+      "preferred_tender_min_inr": "1000000",
+      "preferred_tender_max_inr": "15000000",
+      "locations": [
+        "Jharkhand",
+        "Odisha"
+      ],
+      "registration_status": "other",
+      "other_registration": "GST",
+      "expected_first": "03/2025"
+    }
+  ],
+  "tenders": [
+    {
+      "file": "tenderlens-match-tourism.pdf",
+      "extraction_sample": "tenderlens-ie-tourism.pdf",
+      "external_id": "TOU2526GSRC00100",
+      "snapshot": {
+        "title": "Inviting open competitive bidding for supply of computer items and toner refilling in tourism department",
+        "category": "Goods"
+      },
+      "pages": [
+        3
+      ]
+    },
+    {
+      "file": "tenderlens-match-cochin.pdf",
+      "extraction_sample": "tenderlens-ie-cochin.pdf",
+      "external_id": "COPA/CME/2026-27/FFF/NTB",
+      "snapshot": {
+        "title": "Augmentation of Fire Fighting Facility at NTB Jetty on turnkey basis for handling POL",
+        "category": "Works",
+        "location": "NTB Jetty"
+      },
+      "pages": [
+        3,
+        8
+      ]
+    },
+    {
+      "file": "tenderlens-match-jharkhand.pdf",
+      "extraction_sample": "tenderlens-ie-jharkhand.pdf",
+      "external_id": "03/2025",
+      "snapshot": {
+        "title": "Selection of a Technical Agency for Scoping, Identification and Assessment of Carbon Credit Opportunities",
+        "category": "Services",
+        "location": "Jharkhand"
+      },
+      "pages": [
+        1
+      ]
+    }
+  ]
+}

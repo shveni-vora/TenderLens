@@ -1,0 +1,84 @@
+[
+  {
+    "file": "tenderlens-insights-cochin.pdf",
+    "extraction_sample": "tenderlens-ie-cochin.pdf",
+    "metadata": {
+      "title": "Augmentation of Fire Fighting Facility at NTB Jetty on turnkey basis for handling POL"
+    },
+    "expected": {
+      "industries": [
+        "Construction and Infrastructure"
+      ],
+      "product_categories": [
+        "Unclassified"
+      ],
+      "service_categories": [
+        "Construction and installation"
+      ],
+      "locations": [
+        "NTB Jetty"
+      ],
+      "government_departments": [
+        "Unclassified"
+      ],
+      "procurement_types": [
+        "Works"
+      ]
+    }
+  },
+  {
+    "file": "tenderlens-insights-jharkhand.pdf",
+    "extraction_sample": "tenderlens-ie-jharkhand.pdf",
+    "metadata": {
+      "title": "Selection of a Technical Agency for Scoping, Identification, and Assessment of Carbon Credit Opportunities in Nature Based Solutions (NBS) and Non Nature Based Solutions (Non-NBS) Sectors in Jharkhand",
+      "government_department": "Department of Forest, Environment & Climate Change"
+    },
+    "expected": {
+      "industries": [
+        "Professional Services"
+      ],
+      "product_categories": [
+        "Unclassified"
+      ],
+      "service_categories": [
+        "Consulting and assessment"
+      ],
+      "locations": [
+        "Jharkhand"
+      ],
+      "government_departments": [
+        "Department of Forest, Environment & Climate Change"
+      ],
+      "procurement_types": [
+        "Services"
+      ]
+    }
+  },
+  {
+    "file": "tenderlens-insights-tourism.pdf",
+    "extraction_sample": "tenderlens-ie-tourism.pdf",
+    "metadata": {
+      "title": "Inviting open competitive bidding for supply of computer items and toner refilling in tourism department"
+    },
+    "expected": {
+      "industries": [
+        "Information Technology"
+      ],
+      "product_categories": [
+        "IT equipment and consumables"
+      ],
+      "service_categories": [
+        "IT support and maintenance"
+      ],
+      "locations": [
+        "Unclassified"
+      ],
+      "government_departments": [
+        "Commissioner Tourism Department"
+      ],
+      "procurement_types": [
+        "Goods"
+      ]
+    }
+  }
+]
